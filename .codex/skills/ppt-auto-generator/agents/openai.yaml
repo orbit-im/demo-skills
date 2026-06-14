@@ -1,0 +1,7 @@
+interface:
+  display_name: "PPT Auto Generator"
+  short_description: "Generate structured presentation decks"
+  default_prompt: "Use $ppt-auto-generator to plan slides and generate a .pptx deck from a presentation topic, audience, and duration."
+
+policy:
+  allow_implicit_invocation: true

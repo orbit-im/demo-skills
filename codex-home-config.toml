@@ -1,0 +1,33 @@
+model = "gpt-5.4"
+model_reasoning_effort = "medium"
+service_tier = "default"
+
+[projects."/Users/jinnn.ni/cursor/demodev"]
+trust_level = "trusted"
+
+[projects."/Users/jinnn.ni/cursor/demodev/prompt-market"]
+trust_level = "trusted"
+
+[projects."/Users/jinnn.ni/cursor/bigshort-index"]
+trust_level = "trusted"
+
+[projects."/Users/jinnn.ni/cursor/demosk"]
+trust_level = "trusted"
+
+[tui.model_availability_nux]
+"gpt-5.5" = 4
+
+[mcp_servers.supabase]
+url = "https://mcp.supabase.com/mcp?project_ref=vcoajapzzcpfcagiwmpx&features=docs%2Cdatabase%2Caccount%2Cdebugging%2Cdevelopment%2Cfunctions%2Cbranching%2Cstorage"
+
+[notice.model_migrations]
+"gpt-5.3-codex" = "gpt-5.5"
+"gpt-5.4" = "gpt-5.5"
+
+[[hooks.Stop]]
+
+[[hooks.Stop.hooks]]
+type = "command"
+command = 'python3 "/Users/jinnn.ni/.codex/hooks/notify_waiting_macos.py"'
+timeout = 10
+statusMessage = "Sending macOS wait notification"

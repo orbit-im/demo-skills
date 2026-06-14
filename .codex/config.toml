@@ -1,0 +1,7 @@
+[[hooks.Stop]]
+
+[[hooks.Stop.hooks]]
+type = "command"
+command = 'python3 "/Users/jinnn.ni/.codex/hooks/notify_waiting_macos.py"'
+timeout = 10
+statusMessage = "Sending macOS wait notification"
